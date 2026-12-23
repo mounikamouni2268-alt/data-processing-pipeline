@@ -1,0 +1,9 @@
+id,name,age,city,salary
+1,Ananya,25,Hyderabad,50000
+2,Rahul,30,Bangalore,65000
+3,Priya,,Chennai,55000
+4,Kiran,28,,48000
+5,Sneha,26,Pune,60000
+2,Rahul,30,Bangalore,65000
+6,Arjun,32,Hyderabad,
+7,Divya,24,Delhi,52000
